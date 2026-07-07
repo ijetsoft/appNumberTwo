@@ -1,0 +1,13 @@
+h1 {
+    color:brown
+}
+body {
+    background-color: rgb(243, 215, 184);
+}
+div { border: 1px solid black; }
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(255, 255, 255);
+    flex-direction: row;
+}
